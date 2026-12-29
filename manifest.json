@@ -1,0 +1,10 @@
+{
+  "name": "星罗",
+  "short_name": "星罗",
+  "description": "一群AI如星辰议事，指挥官派活分工",
+  "display": "standalone",
+  "background_color": "#070b24",
+  "theme_color": "#070b24",
+  "start_url": ".",
+  "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}
